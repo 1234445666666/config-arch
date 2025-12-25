@@ -1,0 +1,13 @@
+[font]
+size = 10.0
+
+[font.normal]
+family = "Hack Nerd Font" 
+style = "Regular"
+
+[colors]
+primary = { background = "#282a36", foreground = "#f8f8f2" }
+
+[bell]
+animation = "EaseOut"
+color = "#000000"   
